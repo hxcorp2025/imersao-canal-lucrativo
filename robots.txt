@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /lucrando/acesso/
+Disallow: /recado/
+Disallow: /recado2/
 
 Sitemap: https://aula.joaoadolfooficial.com/sitemap.xml
