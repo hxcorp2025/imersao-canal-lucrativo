@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="pt-BR" data-pagina="formulariolcy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>!function(){var e={},t=!1;try{var n=location.search.replace(/^\?/,"");if(n){var a=/^(fn|ln|em|ph|document|documento|doc|cpf|cnpj|email|e-mail|mail|name|nome|full_?name|first_?name|last_?name|phone|phone_?number|user_?email|user_?name|telefone|cellphone|celular|mobile|whatsapp)$/i,r=[],o=!1;n.split("&").forEach((function(n){if(n){var l=n.indexOf("="),i=l<0?n:n.slice(0,l),c=l<0?"":n.slice(l+1);try{i=decodeURIComponent(i.replace(/\+/g," ")),c=decodeURIComponent(c.replace(/\+/g," "))}catch(e){}/^(user_?email|email|e-mail|mail)$/i.test(i)&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(c).trim())&&(e.email=String(c).trim().toLowerCase(),t=!0),/^(phone_?number|phone|telefone|celular|cellphone|mobile|whatsapp)$/i.test(i)&&/^\+?[\d\s().-]{8,22}$/.test(c)&&(e.phone=String(c).replace(/\D/g,""),t=!0),/^(full_?name|user_?name|name|nome)$/i.test(i)&&c&&!/@/.test(c)&&(e.name=String(c).trim().replace(/\s+/g," ").slice(0,80),t=!0),a.test(i)||/@/.test(c)||/^\+\d{10,14}$/.test(c)?o=!0:r.push(n)}})),o&&history.replaceState(history.state,"",location.pathname+(r.length?"?"+r.join("&"):"")+location.hash)}}catch(e){}try{e.phone&&/^55\d{10,11}$/.test(e.phone)&&(e.phone=e.phone.slice(2))}catch(e){}try{var l=JSON.parse(localStorage.getItem("lcy_lead")||"null")||{};["name","email","phone"].forEach((function(t){!e[t]&&l[t]&&(e[t]=String(l[t]))})),t&&localStorage.setItem("lcy_lead",JSON.stringify({name:e.name||"",email:e.email||"",phone:e.phone||""}))}catch(e){}window.HX_LEAD=e;try{var i={},c=String(e.email||"").trim().toLowerCase(),s=String(e.phone||"").replace(/\D/g,""),m=String(e.name||"").toLowerCase().replace(/\s+/g," ").trim();if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c)&&(i.em=c),/^\d{10,11}$/.test(s)&&(s="55"+s),/^\d{12,15}$/.test(s)&&(i.ph=s),m){var p=m.split(" ").map((function(e){try{return e.replace(new RegExp("[^\\p{L}]","gu"),"")}catch(t){return e}})).filter(Boolean);p.length&&(i.fn=p[0],p.length>1&&p[p.length-1]!==p[0]&&(i.ln=p[p.length-1]))}window.LCY_AM=i;var h=Object.keys(i);h.length&&window.crypto&&crypto.subtle&&(window.LCY_UD=Promise.all(h.map((function(e){return crypto.subtle.digest("SHA-256",(new TextEncoder).encode(i[e])).then((function(e){return Array.prototype.map.call(new Uint8Array(e),(function(e){return("0"+e.toString(16)).slice(-2)})).join("")}))}))).then((function(e){var t={};return h.forEach((function(n,a){t[n]=[e[a]]})),window.LCY_UD_VAL=t,t})).catch((function(){return null})))}catch(e){}}();</script>
+<script>!function(){var t=location.hostname,e=/(^|\.)joaoadolfooficial\.com$/.test(t)||/(^|\.)joaoadolfo\.com$/.test(t);window.HX_ATIVO=e;var o=window.HX_CFG={tipo:"questionario",headline:"formulariolcy",funil:"LCY_POS",clarity:"lcy-formulario"};if(window.LCY_HEADLINE=function(){try{return t=new URLSearchParams(location.search),e=o.precos&&o.precos[t.get("v")]?String(t.get("v")):"",n="vendas"===o.tipo&&"1"===t.get("gate"),(e||n)&&(window.HX_VARIANTE={preco:e||String(o.valor),gate:n?1:0}),o.headline+e+(n?"gate":"")}catch(t){return o.headline}var t,e,n}(),o.vsl&&(window.LCY_VSL=o.vsl),e){try{if(!/[?&](token|s_id)=/i.test(location.search)){var n=document.createElement("script");n.async=!0,n.src="https://data.hub.la/hub.min.js?wk=wk_znHvVqveVpb0SB2AZxQeyDphO0u2",(document.head||document.documentElement).appendChild(n)}}catch(r){}var a,c,r,i,l,d;a=window,c=document,r="script",a.fbq||(i=a.fbq=function(){i.callMethod?i.callMethod.apply(i,arguments):i.queue.push(arguments)},a._fbq||(a._fbq=i),i.push=i,i.loaded=!0,i.version="2.0",i.queue=[],(l=c.createElement(r)).async=!0,l.src="https://connect.facebook.net/en_US/fbevents.js",(d=c.getElementsByTagName(r)[0]).parentNode.insertBefore(l,d)),window.HX_SID=function(){try{var t="hx_sid",e=localStorage.getItem(t);return e||(e="s_"+Date.now().toString(36)+Math.random().toString(36).slice(2,8),localStorage.setItem(t,e)),e}catch(t){return"s_"+Date.now().toString(36)+Math.random().toString(36).slice(2,8)}}(),window.HX_PID=function(){var t=/^[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/,e="";try{var o=document.cookie.match(/(?:^|;\s*)_hxpid=([^;]+)/);o&&(e=decodeURIComponent(o[1]))}catch(t){}if(t.test(e)){try{localStorage.setItem("hx_pid_local",e)}catch(t){}return e}try{e=localStorage.getItem("hx_pid_local")||""}catch(t){e=""}if(t.test(e))return e;try{var n,a=new Uint8Array(16),c=Date.now(),r="";for(crypto.getRandomValues(a),n=0;n<6;n++)a[n]=255&Math.floor(c/Math.pow(2,8*(5-n)));for(a[6]=15&a[6]|112,a[8]=63&a[8]|128,n=0;n<16;n++)r+=("0"+a[n].toString(16)).slice(-2);e=r.slice(0,8)+"-"+r.slice(8,12)+"-"+r.slice(12,16)+"-"+r.slice(16,20)+"-"+r.slice(20)}catch(t){return""}try{localStorage.setItem("hx_pid_local",e)}catch(t){}return e}(),window.HX_HASH=function(t,e){try{if(!t)return;crypto.subtle.digest("SHA-256",(new TextEncoder).encode(t)).then((function(t){window[e]=Array.prototype.map.call(new Uint8Array(t),(function(t){return("0"+t.toString(16)).slice(-2)})).join("")})).catch((function(){}))}catch(t){}},HX_HASH(window.HX_SID,"HX_SID_HASH"),HX_HASH(window.HX_PID,"HX_PID_HASH"),window.HX_SET_PID=function(t){try{if(!/^[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(t)||t===window.HX_PID)return;window.HX_PID=t,window.HX_PID_HASH=null;try{localStorage.setItem("hx_pid_local",t)}catch(t){}HX_HASH(t,"HX_PID_HASH")}catch(t){}},window.HX_PID_PIXEL=window.HX_PID||window.HX_SID,HX_HASH(window.HX_PID_PIXEL,"HX_PID_PIXEL_HASH"),window.HX_PV_EID="pv_"+Date.now().toString(36)+Math.random().toString(36).slice(2,8),fbq("init","1452797958735774",Object.assign({external_id:window.HX_PID_PIXEL},window.LCY_AM||{})),fbq("track","PageView",{},{eventID:window.HX_PV_EID}),document.addEventListener("click",(function(t){t.target&&t.target.closest&&t.target.closest('a[href*="wa.me"]')&&"function"==typeof fbq&&fbq("track","Contact")}),!0)}}();</script>
+<link rel="icon" href="/efeito-bumerangue/a/favicon-32.d9976522.png" sizes="32x32">
+<link rel="icon" href="/efeito-bumerangue/a/favicon-192.cc39241c.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/efeito-bumerangue/a/favicon-180.f72eb566.png">
+<title>Compra confirmada · Lucrando com YouTube</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120304">
+<meta name="color-scheme" content="dark">
+<style>@font-face{font-family:Montserrat;font-style:normal;font-weight:400 800;font-display:swap;src:url(/formulariolcy/a/montserrat-latin-ext.54d9a78b.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Montserrat;font-style:normal;font-weight:400 800;font-display:swap;src:url(/formulariolcy/a/montserrat-latin.06b16db7.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+<!--
+  Página de obrigado + formulário em etapas · Lucrando com YouTube · JA Educação
+  Perguntas copiadas do Google Forms (3 blocos: seus dados, seu momento, seu objetivo).
+  • Visual e etapas no padrão do formulário de vagas (jaeducacao.com.br/trabalhe-conosco).
+  • Rascunho salvo no navegador (localStorage) até o envio.
+  • Respostas enviadas por POST (JSON) para o webhook. Procure "TROCAR:" no código.
+-->
+<style>:root{--bg:#120304;--bg-2:#1c0507;--bg-3:#2a0709;--wine:#870b11;--red:#e3141d;--red-2:#ff2a33;--text:#f7efee;--muted:#c9aeac;--line:rgba(255,255,255,.10);--card:rgba(255,255,255,.04);--ok:#2bd36b;--radius:18px}*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}[hidden]{display:none!important}body{background:radial-gradient(120% 60% at 50% 0%,#250608 0%,var(--bg) 70%);min-height:100vh;min-height:100dvh;color:var(--text);font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}.wrap{max-width:640px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-right)) calc(80px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}.eyebrow{display:flex;line-height:1.5;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red-2);margin-bottom:14px}.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}.h1{font-family:Montserrat,system-ui,sans-serif;font-weight:800;text-transform:uppercase;line-height:1.05;font-size:clamp(34px,9vw,52px);margin-bottom:16px}.red{color:var(--red-2)}.lead{color:var(--muted);font-size:clamp(16px,4.2vw,18px)}.lead strong{color:var(--text)}.head{text-align:left}.lead+.lead{margin-top:16px}.note{margin-top:20px;padding:16px 18px;border-left:3px solid var(--red-2);border-radius:0 12px 12px 0;background:rgba(227,20,29,.08);font-size:15px;color:var(--text)}.logo{display:block;height:64px;width:auto;margin:0 0 30px}.perks{list-style:none;margin:22px 0 0;display:grid;gap:12px}.perks li{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.perks b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;background:linear-gradient(180deg,var(--red-2),var(--red));color:#fff}.perks strong{display:block;font-size:16px;line-height:1.3}.perks span{display:block;color:var(--muted);font-size:14px;margin-top:2px}.cta{width:100%;max-width:none}.card{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px 26px}.progress{margin-bottom:22px}.progress-top{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}.progress-top b{color:var(--red-2)}.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--wine),var(--red-2));transition:width .35s ease}.step{display:none}.step.on{display:block;animation:in .3s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.step h2{font-family:Montserrat,system-ui,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(22px,6vw,28px);line-height:1.05;margin-bottom:6px}.step>p.sub{color:var(--muted);font-size:15px;margin-bottom:20px}.field{margin-bottom:20px}.field>label,.field>.q{display:block;font-weight:700;font-size:15px;margin-bottom:8px;line-height:1.35}.field .opt{font-weight:500;color:var(--muted);font-size:13px}input[type=text],input[type=email],input[type=tel],input[type=url],textarea{width:100%;background:rgba(255,255,255,.05);border:1.5px solid var(--line);border-radius:12px;color:var(--text);font:inherit;font-size:16px;padding:14px 16px;min-height:52px;outline:none;transition:border-color .15s,background .15s}textarea{min-height:130px;resize:vertical}input::placeholder,textarea::placeholder{color:rgba(201,174,172,.55)}input:focus,textarea:focus{border-color:var(--red-2);background:rgba(255,255,255,.07)}.choices{display:grid;gap:10px}.choice{position:relative}.choice input{position:absolute;opacity:0;pointer-events:none}.choice span{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);cursor:pointer;transition:border-color .15s,background .15s;line-height:1.35}.choice span::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.35);transition:.15s}.choice.chk span::before{border-radius:6px}.choice input:checked+span{border-color:var(--red-2);background:rgba(227,20,29,.12)}.choice input:checked+span::before{border-color:var(--red-2);background:var(--red-2);box-shadow:inset 0 0 0 4px #2a0709}.choice.chk input:checked+span::before{box-shadow:none;background:var(--red-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}.choice input:focus-visible+span{outline:2px solid var(--red-2);outline-offset:2px}.other-txt{margin-top:10px;display:none}.other-txt.on{display:block}.err{display:none;color:#ff8a8f;font-size:13px;font-weight:600;margin-top:7px}.field.bad .err{display:block}.field.bad input[type=text],.field.bad input[type=email],.field.bad input[type=tel],.field.bad input[type=url],.field.bad textarea,.field.bad .choice span{border-color:#ff5a60}.count{font-size:12px;color:var(--muted);text-align:right;margin-top:6px}.nav{display:flex;gap:12px;margin-top:26px}.btn{display:flex;align-items:center;justify-content:center;gap:10px;flex:1;min-height:58px;padding:14px 22px;border:0;border-radius:14px;font:inherit;font-weight:800;font-size:16px;letter-spacing:.02em;text-transform:uppercase;cursor:pointer;color:#fff;background:linear-gradient(180deg,var(--red-2),var(--red) 60%,#b30f16);box-shadow:0 10px 30px -10px rgba(227,20,29,.7),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .1s,filter .15s}.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(1px)}.btn[disabled]{opacity:.6;cursor:wait}.btn.ghost{flex:0 0 auto;min-width:96px;background:transparent;box-shadow:none;border:1.5px solid var(--line);color:var(--muted)}.draft{margin-top:14px;text-align:center;font-size:12px;color:var(--muted)}.fail{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(255,90,96,.1);border:1px solid rgba(255,90,96,.4);color:#ffb3b6;font-size:14px}.fail.on{display:block}.done{display:none;text-align:center;padding:10px 0}.done.on{display:block;animation:in .4s ease}.done .ok{width:68px;height:68px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:rgba(43,211,107,.12);border:2px solid var(--ok)}.done .ok svg{width:34px;height:34px}.done h2{font-family:Montserrat,system-ui,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,7vw,36px);line-height:1.05;margin-bottom:10px}.hp{position:absolute;left:-9999px;opacity:0}.foot{margin-top:36px;text-align:center;font-size:12px;color:var(--muted)}</style>
+</head>
+<body>
+<main class="wrap">
+  <img class="logo" src="/formulariolcy/a/logo-ja-educacao.6e2d925f.webp" width="240" height="203" alt="JA Educação">
+
+  <div class="head">
+    <span class="eyebrow">Último passo</span>
+    <h1 class="h1">Não fique de fora da Sala Lucrativa</h1>
+    <p class="lead">Quem preenche este formulário garante o <strong>acesso à Sala Lucrativa</strong>, onde você vai estar atualizado do que está dando certo dentro do YouTube. E ainda ganha a <strong>chance de ter uma conversa direta com o nosso especialista</strong>, que olha o seu momento e mostra o próximo passo.</p>
+    <p class="lead"><strong>Quem deixa para depois fica sem acesso à Sala Lucrativa.</strong> Leva só 2 minutos: responda agora e garanta o seu lugar.</p>
+    <p class="note">Responda com calma e com as suas <strong>próprias palavras</strong>. Não existe resposta certa: quanto mais sincera, melhor a gente consegue te ajudar.</p>
+  </div>
+
+  <section class="card" id="card" aria-live="polite">
+    <form id="f" novalidate autocomplete="on">
+      <div class="progress" id="prog">
+        <div class="progress-top"><span id="pl">Seus dados</span><span>Etapa <b id="pn">1</b> de 3</span></div>
+        <div class="bar"><i id="pb"></i></div>
+      </div>
+
+      <!-- ETAPA 1 · Seus dados -->
+      <div class="step on" data-step="0" data-label="Seus dados">
+        <h2>Seus dados</h2>
+        <p class="sub">Para a gente falar com você.</p>
+
+        <div class="field" data-req>
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Nome completo">
+          <div class="err">Informe o seu nome completo.</div>
+        </div>
+        <div class="field" data-req data-kind="tel">
+          <label for="whatsapp">WhatsApp (com DDD)</label>
+          <input type="tel" id="whatsapp" name="whatsapp" inputmode="numeric" autocomplete="tel-national" maxlength="15" placeholder="(11) 91234-5678">
+          <div class="err">Digite um WhatsApp válido com DDD, por exemplo (11) 91234-5678.</div>
+        </div>
+        <div class="field" data-req data-kind="email">
+          <label for="email">E-mail da compra</label>
+          <input type="email" id="email" name="email" inputmode="email" autocomplete="email" placeholder="E-mail da compra">
+          <div class="err">Informe um e-mail válido.</div>
+        </div>
+        <div class="field" data-req>
+          <label for="instagram">Instagram (@)</label>
+          <input type="text" id="instagram" name="instagram" autocapitalize="none" placeholder="@seuusuario">
+          <div class="err">Informe o seu Instagram.</div>
+        </div>
+        <div class="field">
+          <label for="canal">Nome do seu canal no YouTube <span class="opt">(se tiver)</span></label>
+          <input type="text" id="canal" name="nome_canal" placeholder="Nome do canal">
+        </div>
+      </div>
+
+      <!-- ETAPA 2 · Seu momento -->
+      <div class="step" data-step="1" data-label="Seu momento">
+        <h2>Seu momento</h2>
+        <p class="sub">Onde você está hoje.</p>
+
+        <div class="field" data-req data-radio="tempo_joao">
+          <div class="q">Há quanto tempo você acompanha o João?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="tempo_joao" value="Há menos de 1 mês"><span>Há menos de 1 mês</span></label>
+            <label class="choice"><input type="radio" name="tempo_joao" value="De 1 a 6 meses"><span>De 1 a 6 meses</span></label>
+            <label class="choice"><input type="radio" name="tempo_joao" value="De 6 meses a 1 ano"><span>De 6 meses a 1 ano</span></label>
+            <label class="choice"><input type="radio" name="tempo_joao" value="Mais de 1 ano"><span>Mais de 1 ano</span></label>
+          </div>
+          <div class="err">Escolha uma opção.</div>
+        </div>
+
+        <div class="field" data-req data-radio="momento_youtube">
+          <div class="q">Em que momento você está no YouTube hoje?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="momento_youtube" value="Ainda não tenho canal"><span>Ainda não tenho canal</span></label>
+            <label class="choice"><input type="radio" name="momento_youtube" value="Tenho canal, mas ainda não posto com constância"><span>Tenho canal, mas ainda não posto com constância</span></label>
+            <label class="choice"><input type="radio" name="momento_youtube" value="Posto, mas o canal não cresce"><span>Posto, mas o canal não cresce</span></label>
+            <label class="choice"><input type="radio" name="momento_youtube" value="Já tenho resultado e quero crescer mais"><span>Já tenho resultado e quero crescer mais</span></label>
+          </div>
+          <div class="err">Escolha uma opção.</div>
+        </div>
+
+        <div class="field" data-req data-radio="atuacao" data-other>
+          <div class="q">O que você faz hoje?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="atuacao" value="Profissional liberal (advogado, nutricionista, psicólogo, médico…)"><span>Profissional liberal (advogado, nutricionista, psicólogo, médico…)</span></label>
+            <label class="choice"><input type="radio" name="atuacao" value="Empresário(a)"><span>Empresário(a)</span></label>
+            <label class="choice"><input type="radio" name="atuacao" value="Profissional autônomo"><span>Profissional autônomo</span></label>
+            <label class="choice"><input type="radio" name="atuacao" value="Mentor, coach ou infoprodutor"><span>Mentor, coach ou infoprodutor</span></label>
+            <label class="choice"><input type="radio" name="atuacao" value="__outro"><span>Outro</span></label>
+          </div>
+          <input type="text" class="other-txt" name="atuacao_outro" placeholder="Conte o que você faz" aria-label="Outro: o que você faz hoje">
+          <div class="err">Escolha uma opção (e descreva, se for Outro).</div>
+        </div>
+
+        <div class="field" data-req data-radio="faturamento">
+          <div class="q">Qual a faixa de faturamento mensal do seu negócio hoje?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="faturamento" value="Ainda não faturo"><span>Ainda não faturo</span></label>
+            <label class="choice"><input type="radio" name="faturamento" value="Até R$ 5 mil"><span>Até R$ 5 mil</span></label>
+            <label class="choice"><input type="radio" name="faturamento" value="R$ 5 a 10 mil"><span>R$ 5 a 10 mil</span></label>
+            <label class="choice"><input type="radio" name="faturamento" value="R$ 10 a 20 mil"><span>R$ 10 a 20 mil</span></label>
+            <label class="choice"><input type="radio" name="faturamento" value="R$ 20 a 50 mil"><span>R$ 20 a 50 mil</span></label>
+            <label class="choice"><input type="radio" name="faturamento" value="Acima de R$ 50 mil"><span>Acima de R$ 50 mil</span></label>
+          </div>
+          <div class="err">Escolha uma opção.</div>
+        </div>
+
+        <div class="field" data-req data-check="origem_clientes">
+          <div class="q">Como os clientes chegam até você hoje? <span class="opt">(pode marcar mais de uma)</span></div>
+          <div class="choices">
+            <label class="choice chk"><input type="checkbox" name="origem_clientes" value="Indicação"><span>Indicação</span></label>
+            <label class="choice chk"><input type="checkbox" name="origem_clientes" value="Instagram"><span>Instagram</span></label>
+            <label class="choice chk"><input type="checkbox" name="origem_clientes" value="Tráfego pago"><span>Tráfego pago</span></label>
+            <label class="choice chk"><input type="checkbox" name="origem_clientes" value="Outro canal"><span>Outro canal</span></label>
+            <label class="choice chk"><input type="checkbox" name="origem_clientes" value="Ainda não tenho clientes" data-solo><span>Ainda não tenho clientes</span></label>
+          </div>
+          <div class="err">Marque ao menos uma opção.</div>
+        </div>
+      </div>
+
+      <!-- ETAPA 3 · Seu objetivo -->
+      <div class="step" data-step="2" data-label="Seu objetivo">
+        <h2>Seu objetivo</h2>
+        <p class="sub">Aonde você quer chegar.</p>
+
+        <div class="field" data-req data-radio="dificuldade" data-other>
+          <div class="q">Qual a sua maior dificuldade hoje?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="dificuldade" value="Não sei qual assunto falar nos vídeos"><span>Não sei qual assunto falar nos vídeos</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="Não tenho tempo para manter a constância de postagem"><span>Não tenho tempo para manter a constância de postagem</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="Não sei por onde começar"><span>Não sei por onde começar</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="Tenho vergonha da câmera"><span>Tenho vergonha da câmera</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="Não sei editar"><span>Não sei editar</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="Não vejo clientes vindo do canal"><span>Não vejo clientes vindo do canal</span></label>
+            <label class="choice"><input type="radio" name="dificuldade" value="__outro"><span>Outro</span></label>
+          </div>
+          <input type="text" class="other-txt" name="dificuldade_outro" placeholder="Qual é a sua maior dificuldade?" aria-label="Outro: maior dificuldade">
+          <div class="err">Escolha uma opção (e descreva, se for Outro).</div>
+        </div>
+
+        <div class="field" data-req data-radio="investimento">
+          <div class="q">Já investiu em algo para crescer no YouTube?</div>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="investimento" value="Nunca investi"><span>Nunca investi</span></label>
+            <label class="choice"><input type="radio" name="investimento" value="Já fiz cursos"><span>Já fiz cursos</span></label>
+            <label class="choice"><input type="radio" name="investimento" value="Já contratei agência ou editor (mas não tive resultado)"><span>Já contratei agência ou editor (mas não tive resultado)</span></label>
+          </div>
+          <div class="err">Escolha uma opção.</div>
+        </div>
+
+        <div class="field" data-req>
+          <label for="meta">O que você quer conquistar com o YouTube nos próximos 6 meses?</label>
+          <textarea id="meta" name="meta_6_meses" maxlength="1000" placeholder="Escreva com as suas palavras"></textarea>
+          <div class="count"><span id="cc">0</span>/1000</div>
+          <div class="err">Conte em poucas palavras o que você quer conquistar.</div>
+        </div>
+      </div>
+
+      <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="nav">
+        <button type="button" class="btn ghost" id="back" data-go hidden>Voltar</button>
+        <button type="submit" class="btn" id="next" data-go>Continuar</button>
+      </div>
+      <div class="fail" id="fail" role="alert">Não conseguimos enviar agora. Suas respostas continuam salvas neste aparelho: confira a internet e toque em enviar de novo.</div>
+      <p class="draft" id="draft">Suas respostas ficam salvas neste aparelho enquanto você preenche.</p>
+    </form>
+
+    <div class="done" id="done">
+      <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#2bd36b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Sua vaga está <span class="red">garantida</span></h2>
+      <p class="lead">Nosso time vai analisar as suas respostas. Se o momento encaixar, <strong>a gente entra em contato</strong> para entender melhor o seu cenário.</p>
+      <p class="lead"><strong>Fique de olho no seu WhatsApp:</strong> é por lá que tudo acontece.</p>
+    </div>
+  </section>
+
+  <p class="foot">© JA Educação · Transformando vidas e negócios através do YouTube</p>
+</main>
+
+<script>
+(function(){
+  var SB = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  // TROCAR: URL do webhook que recebe as respostas (POST, JSON).
+  var WEBHOOK_URL = "https://joao-adolfo-n8n.zclwyb.easypanel.host/webhook/form-lcy";
+  var KEY = "lucrando_obrigado_rascunho_v1";
+
+  var form = document.getElementById("f");
+  var steps = [].slice.call(form.querySelectorAll(".step"));
+  var back = document.getElementById("back"), next = document.getElementById("next");
+  var pb = document.getElementById("pb"), pn = document.getElementById("pn"), pl = document.getElementById("pl");
+  var cur = 0, sending = false, FAIL_MSG = document.getElementById("fail").textContent;
+
+  /* ---------- WhatsApp: máscara e validação (celular BR: DDD + 9 + 8 dígitos) ---------- */
+  var DDDS = "11 12 13 14 15 16 17 18 19 21 22 24 27 28 31 32 33 34 35 37 38 41 42 43 44 45 46 47 48 49 51 53 54 55 61 62 63 64 65 66 67 68 69 71 73 74 75 77 79 81 82 83 84 85 86 87 88 89 91 92 93 94 95 96 97 98 99".split(" ");
+  function phoneDigits(v){
+    var d = String(v).replace(/\D/g, "");
+    if(d.length > 11 && d.indexOf("55") === 0) d = d.slice(2); // colou com +55
+    return d.slice(0, 11);
+  }
+  function phoneMask(d){
+    if(!d) return "";
+    if(d.length <= 2) return "(" + d;
+    if(d.length <= 7) return "(" + d.slice(0,2) + ") " + d.slice(2);
+    return "(" + d.slice(0,2) + ") " + d.slice(2,7) + "-" + d.slice(7);
+  }
+  function phoneOk(v){
+    var d = phoneDigits(v);
+    return d.length === 11 && DDDS.indexOf(d.slice(0,2)) > -1 && d.charAt(2) === "9" && !/^(\d)\1+$/.test(d.slice(2));
+  }
+
+  /* ---------- rascunho ---------- */
+  function collect(){
+    var d = {step:cur, v:{}};
+    [].forEach.call(form.elements, function(el){
+      if(!el.name || el.name === "site") return;
+      if(el.type === "radio"){ if(el.checked) d.v[el.name] = el.value; }
+      else if(el.type === "checkbox"){ (d.v[el.name] = d.v[el.name] || []); if(el.checked) d.v[el.name].push(el.value); }
+      else d.v[el.name] = el.value;
+    });
+    return d;
+  }
+  function save(){ if(save.hxFim) return; try{ localStorage.setItem(KEY, JSON.stringify(collect())); }catch(e){} }
+  function restore(){
+    try{
+      var d = JSON.parse(localStorage.getItem(KEY) || "null"); if(!d) return;
+      [].forEach.call(form.elements, function(el){
+        if(!el.name || !(el.name in d.v)) return;
+        var val = d.v[el.name];
+        if(el.type === "radio") el.checked = (el.value === val);
+        else if(el.type === "checkbox") el.checked = (val || []).indexOf(el.value) > -1;
+        else el.value = val;
+      });
+      cur = Math.min(d.step || 0, steps.length - 1);
+    }catch(e){}
+  }
+
+  /* ---------- "Outro" e "nenhum" ---------- */
+  function syncOther(){
+    [].forEach.call(form.querySelectorAll("[data-other]"), function(f){
+      var r = f.querySelector("input[type=radio]:checked"), t = f.querySelector(".other-txt");
+      t.classList.toggle("on", !!r && r.value === "__outro");
+    });
+  }
+  form.addEventListener("change", function(e){
+    var el = e.target;
+    if(el.type === "checkbox"){
+      var boxes = form.querySelectorAll('input[type=checkbox][name="'+el.name+'"]');
+      [].forEach.call(boxes, function(b){
+        if(el.checked && el.hasAttribute("data-solo") && b !== el) b.checked = false;
+        if(el.checked && !el.hasAttribute("data-solo") && b.hasAttribute("data-solo")) b.checked = false;
+      });
+    }
+    syncOther();
+    var f = el.closest(".field"); if(f) f.classList.remove("bad");
+    save();
+  });
+  form.addEventListener("input", function(e){
+    var f = e.target.closest(".field"); if(f) f.classList.remove("bad");
+    if(e.target.id === "whatsapp") e.target.value = phoneMask(phoneDigits(e.target.value));
+    if(e.target.id === "meta") document.getElementById("cc").textContent = e.target.value.length;
+    save();
+  });
+
+  /* ---------- validação ---------- */
+  function val(f){
+    if(f.hasAttribute("data-radio")){
+      var r = f.querySelector("input[type=radio]:checked"); if(!r) return false;
+      if(r.value === "__outro") return f.querySelector(".other-txt").value.trim().length > 1;
+      return true;
+    }
+    if(f.hasAttribute("data-check")) return !!f.querySelector("input[type=checkbox]:checked");
+    var i = f.querySelector("input,textarea"); if(!i) return true;
+    var v = i.value.trim(), req = f.hasAttribute("data-req");
+    if(!v) return !req;
+    var k = f.getAttribute("data-kind");
+    if(k === "email") return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(k === "tel") return phoneOk(v);
+    if(i.type === "url") return /^(https?:\/\/)?([\w-]+\.)+[\w-]{2,}(\/\S*)?$/i.test(v);
+    if(i.name === "nome") return v.split(/\s+/).length >= 2;
+    return v.length > 1;
+  }
+  function validate(idx){
+    var first = null;
+    [].forEach.call(steps[idx].querySelectorAll(".field"), function(f){
+      var ok = val(f); f.classList.toggle("bad", !ok);
+      if(!ok && !first) first = f;
+    });
+    if(first){
+      try{window.HXF.qInvalido(idx, steps[idx])}catch(hxE){}
+      first.scrollIntoView({behavior:SB, block:"center"});
+      var i = first.querySelector("input:not([type=radio]):not([type=checkbox]),textarea"); if(i) i.focus({preventScroll:true});
+      return false;
+    }
+    return true;
+  }
+
+  /* ---------- navegação ---------- */
+  function show(n, scroll){
+    cur = n;
+    steps.forEach(function(s, i){ s.classList.toggle("on", i === n); });
+    pn.textContent = n + 1;
+    pl.textContent = steps[n].getAttribute("data-label");
+    pb.style.width = ((n + 1) / steps.length * 100) + "%";
+    back.hidden = n === 0;
+    document.querySelector(".head").hidden = n > 0; // intro só na etapa 1
+    next.textContent = n === steps.length - 1 ? "Enviar respostas" : "Continuar";
+    syncOther();
+    if(scroll) document.getElementById("card").scrollIntoView({behavior:SB, block:"start"});
+    save();
+  }
+  back.addEventListener("click", function(){ if(cur > 0) show(cur - 1, true); });
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    if(sending || !validate(cur)) return;
+    if(cur < steps.length - 1){ show(cur + 1, true); try{window.HXF.qEtapa(cur)}catch(hxE){} return; }
+    if(form.elements.site.value) return; // robô
+    send();
+  });
+
+  /* ---------- envio ---------- */
+  function payload(){
+    var d = collect().v, out = {};
+    function pick(name, other){ var v = d[name]; return v === "__outro" ? ("Outro: " + (d[other] || "").trim()) : v; }
+    out.nome = d.nome.trim();
+    out.whatsapp = d.whatsapp.trim();
+    out.whatsapp_numeros = "55" + phoneDigits(d.whatsapp);
+    out.email = d.email.trim();
+    out.instagram = d.instagram.trim();
+    out.nome_canal = (d.nome_canal || "").trim();
+    out.tempo_acompanha_joao = d.tempo_joao;
+    out.momento_youtube = d.momento_youtube;
+    out.atuacao = pick("atuacao", "atuacao_outro");
+    out.faturamento = d.faturamento;
+    out.origem_clientes = d.origem_clientes;
+    out.maior_dificuldade = pick("dificuldade", "dificuldade_outro");
+    out.investimento = d.investimento;
+    out.meta_6_meses = d.meta_6_meses.trim();
+    out.enviado_em = new Date().toISOString();
+    out.pagina = location.href;
+    return out;
+  }
+  function finish(){
+    save.hxFim = true;
+    try{ localStorage.removeItem(KEY); }catch(e){}
+    form.style.display = "none";
+    document.querySelector(".head").hidden = true;
+    document.getElementById("done").classList.add("on");
+    document.getElementById("card").scrollIntoView({behavior:SB, block:"start"});
+  }
+  function send(){
+    var fail = document.getElementById("fail"); fail.classList.remove("on");
+    sending = true; next.disabled = true; next.textContent = "Enviando...";
+    if(/^TROCAR/.test(WEBHOOK_URL)){ // webhook não configurado: não finge que enviou
+      sending = false; next.disabled = false; next.textContent = "Enviar respostas";
+      fail.textContent = "O envio ainda não está disponível. Tente novamente em instantes."; fail.classList.add("on"); return;
+    }
+    // text/plain evita pré-checagem CORS, que muitos webhooks não respondem
+    var ac = window.AbortController ? new AbortController() : null, tm = setTimeout(function(){ if(ac) ac.abort(); }, 15000);
+    fail.textContent = FAIL_MSG;
+    var hxP = payload(); try{window.HXF.qEnvio(hxP)}catch(hxE){}
+    fetch(WEBHOOK_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=UTF-8"}, body:JSON.stringify(hxP), keepalive:true, signal: ac ? ac.signal : undefined})
+      .then(function(r){ clearTimeout(tm); if(!r.ok) throw new Error(r.status); try{window.HXF.qResultado(true, r.status)}catch(hxE){} finish(); })
+      .catch(function(hxErr){
+        try{window.HXF.qResultado(false, hxErr)}catch(hxE){}
+        clearTimeout(tm);
+        sending = false; next.disabled = false; next.textContent = "Enviar respostas";
+        fail.classList.add("on");
+      });
+  }
+
+  restore();
+  /* pré-preenche com os dados que vêm na URL */
+  try{ var qs = new URLSearchParams(location.search), hxU = null;
+    try{ hxU = new URLSearchParams(new URL(performance.getEntriesByType('navigation')[0].name).search); }catch(hxE){}
+    ['nome','email','whatsapp'].forEach(function(k){
+      var v = (qs.get(k) || (hxU && hxU.get(k)) || '').trim();
+      if(!v && !form.elements[k].value){ try{ v = String((window.HX_LEAD || {})[{nome:'name',email:'email',whatsapp:'phone'}[k]] || '').trim(); }catch(hxE){} }
+      if(!v) return;
+      if(k === 'whatsapp'){ v = v.replace(/\D/g,''); if(v.length > 11 && v.indexOf('55') === 0) v = v.slice(2); }
+      form.elements[k].value = v;
+    });
+  }catch(e){}
+  var w = form.elements.whatsapp; w.value = phoneMask(phoneDigits(w.value));
+  document.getElementById("cc").textContent = form.elements.meta_6_meses.value.length;
+  show(cur, false);
+})();
+</script>
+<script>!function(){var t=window.HX_CFG||{},e=window.LCY_REDIGE=function(t){try{return String(t||"").replace(/([?&](token|s_id|mcp_token|fn|ln|em|ph|document|documento|doc|cpf|cnpj|email|e-mail|mail|name|nome|full_?name|first_?name|last_?name|phone|phone_?number|user_?email|user_?name|telefone|cellphone|celular|mobile|whatsapp)=)[^&#]*/gi,"$1[redigido]").replace(/([?&][^=&#]+=)[^&#]*(@|%40)[^&#]*/gi,"$1[redigido]").replace(/([?&][^=&#]+=)(%2B|\+)\d{10,14}(?=[&#]|$)/gi,"$1[redigido]")}catch(t){return""}},n=null,i=null;try{var a=localStorage.getItem("lcy_utms");if(a){var o=JSON.parse(a);o&&o.ts&&Date.now()-o.ts<=6048e5&&o.d&&(n=o.d)}}catch(t){}try{var r=localStorage.getItem("lcy_utm");if(r){var c=JSON.parse(r);c&&(i=Object.assign({},c.first||{},c.last||{}))}}catch(t){}if(window.__LCY_STASH=n,window.__LCY_STASH_JA=i,window.HX_ATIVO){var l="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im50YXZldGptZm90bHdtY2d3c2p1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDQwNTAzNDksImV4cCI6MjA1OTYyNjM0OX0.jWCJr4qPHjiun2BCdx8U4Oi7cQ2gQmU-D0vrk10FGao",u="vendas"!==t.tipo,d=location.hostname,s="aula.joaoadolfooficial.com"===d||/(^|\.)joaoadolfo\.com$/.test(d)?"/t/e":"https://t.joaoadolfooficial.com/t/e",m=function(){try{var t=location.hostname.split(".");return t.length<2?"":t.length>=3&&2===t[t.length-1].length&&/^(com|net|org|gov|edu)$/.test(t[t.length-2])?"."+t.slice(-3).join("."):"."+t.slice(-2).join(".")}catch(t){return""}}(),_=window.LCY_HEADLINE||t.headline||null,f=t.funil||"LCY";window.hxTrack=I;var p=window.HX_PV_EID?{pixel:"1452797958735774",nome:"PageView",id:window.HX_PV_EID}:null;if(v("_fbp"))I("pageview",null,p);else{I("pageview");var h=!1,g=function(t){h||(h=!0,I("fbp_pronto",t&&!v("_fbp")?{pv_meta_sem_fbp:t}:null,p))};!function t(e){h||(v("_fbp")?g():e<12?setTimeout((function(){t(e+1)}),250):g("tempo"))}(0),window.addEventListener("pagehide",(function(){g("saida")})),document.addEventListener("visibilitychange",(function(){"hidden"===document.visibilityState&&g("saida")}))}document.addEventListener("click",(function(t){if(t.target.closest&&!t.target.closest("[data-buy],.buy-go,[data-up-buy],[data-up-no],[data-dn-buy],[data-dn-no],[data-go]")){var n=t.target.closest('[data-open-checkout],a[href*="greenn"],a[href*="payfast"],a[href*="hub.la"],a[href*="checkout"]');if(n)I("checkout_click",{label:(n.textContent||"").trim().slice(0,80),href:e(n.getAttribute&&n.getAttribute("href")||"")});else{var i=t.target.closest(".cta,.btn,.elementor-button,.cta-button");i&&I("cta_click",{label:(i.textContent||"").trim().replace(/\s+/g," ").slice(0,80),href:i.getAttribute&&i.getAttribute("href")||""})}}}),!0)}function v(t){var e=document.cookie.match("(^|;)\\s*"+t+"\\s*=\\s*([^;]+)");return e?e.pop():""}function w(){if(window.HX_SID)return window.HX_SID;try{var t="hx_sid",e=localStorage.getItem(t);return e||(e="s_"+Date.now().toString(36)+Math.random().toString(36).slice(2,8),localStorage.setItem(t,e)),e}catch(t){return"s_"+Date.now().toString(36)+Math.random().toString(36).slice(2,8)}}function b(t){var e="";try{e=new URLSearchParams(location.search).get(t)||""}catch(t){}return e||!u?e:n&&n[t]?String(n[t]):i&&i[t]?String(i[t]):""}function S(t,e){try{document.cookie=t+"="+encodeURIComponent(e)+"; max-age=7776000; path=/"+(m?"; domain="+m:"")+"; SameSite=Lax"+("https:"===location.protocol?"; Secure":"")}catch(t){}}function y(t){try{var e=Object.assign({},t);delete e.meta,fetch("https://ntavetjmfotlwmcgwsju.supabase.co/rest/v1/hx_track_events",{method:"POST",headers:{apikey:l,Authorization:"Bearer "+l,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(e),keepalive:!0}).catch((function(){}))}catch(t){}}function I(n,i,a){var o=window.LCY_VSL||null,r=Object.assign({headline:_,funil:f,gclid:b("gclid")||null,vsl_versao:o?o.versao:null,vturb_player:o?o.player:null},i||{});t.vsl_id&&void 0===r.vsl_id&&(r.vsl_id=t.vsl_id),window.HX_VARIANTE&&void 0===r.variante&&(r.variante=window.HX_VARIANTE);var c=function(t){var n=b("fbclid");return Object.assign({session_id:w(),pid:window.HX_PID||null,event_id:w()+"_"+(t&&t.event_type||"ev")+"_"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),page_host:location.hostname,page_path:location.pathname,page_url:e(location.href),referrer:e(document.referrer||""),utm_source:b("utm_source"),utm_medium:b("utm_medium"),utm_campaign:b("utm_campaign"),utm_content:b("utm_content"),utm_term:b("utm_term"),fbclid:n,fbp:v("_fbp"),fbc:v("_fbc")||(n?"fb.1."+Date.now()+"."+n:""),user_agent:navigator.userAgent,device:/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?"mobile":"desktop"},t||{})}({event_type:n,extra:r});return a&&a.id&&(c.meta=a),function(t){try{return fetch(s,{method:"POST",credentials:"include",headers:{"Content-Type":"application/json"},body:JSON.stringify(t),keepalive:!0}).then((function(t){if(!t.ok)throw new Error("coletor "+t.status);return t.json()})).then((function(t){try{t&&t.fbp&&!v("_fbp")&&S("_fbp",t.fbp),t&&t.fbc&&!v("_fbc")&&S("_fbc",t.fbc),t&&t.pid&&window.HX_SET_PID&&window.HX_SET_PID(t.pid)}catch(t){}})).catch((function(){y(t)}))}catch(e){return y(t),null}}(c)}}();</script>
+<script>!function(){"use strict";var t=window.HX_CFG||{},e=!!window.HX_ATIVO,n=window.HXF={cfg:t,ativo:e};function r(){return window.LCY_HEADLINE||t.headline||""}function a(t){try{return window.LCY_REDIGE?window.LCY_REDIGE(t):""}catch(t){return""}}n.headline=r,n.idMeta=function(t){return t+"_"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)},n.redige=a,n.rotulo=function(t){try{return String(t&&t.textContent||"").trim().replace(/\s+/g," ").slice(0,80)}catch(t){return""}},n.evento=function(t,e,n){try{if(window.hxTrack)return window.hxTrack(t,e||{},n||null)}catch(t){}return null};var i=/^(token|s_id|mcp_token|reveal|hl|v|gate|gs|reset|oferta|playerVersion|playerHost)$/i,o=/^(fn|ln|em|ph|document|documento|doc|cpf|cnpj|e-mail|mail|nome|full_?name|first_?name|last_?name|phone_?number|user_?email|user_?name|telefone|cellphone|celular|mobile|whatsapp)$/i,c=/^(name|email|phone)$/;function u(t,e){return(/^utm_/i.test(e||"")?function(t){return/[^\s@]+@[^\s@]+\.[a-z]{2,}/i.test(t)}(t):/@/.test(t))||/^\+\d{10,14}$/.test(t)}function l(e){try{var n=t.player?document.getElementById("vid-"+t.player):document.querySelector("vturb-smartplayer"),r=n&&n.conversionKey;if(r&&/^v3_/.test(String(r)))return String(r)}catch(t){}try{var a=e&&e.getAttribute&&(e.getAttribute("href")||""),i=a&&a.match(/[?&]src=(v3_[^&#]+)/);if(i){var o=decodeURIComponent(i[1]);if(!t.player||o.indexOf("_"+t.player+"_")>0)return o}}catch(t){}return""}function d(){return t.vsl_id+"__"+t.page_id+"__"+r()+"__sid_"+(window.HX_SID||"")}function s(t){return t?String(t).replace(/(^|__)[A-Za-z0-9]+__[A-Za-z0-9]+__[A-Za-z0-9]*__sid_[A-Za-z0-9_-]*$/,""):""}function f(t){var e=t.toString(),n=e.indexOf("?");if(n<0)return e;var r=e.indexOf("#",n),a=e.slice(n,r<0?e.length:r).replace(/\+/g,"%20");return e.slice(0,n)+a+(r<0?"":e.slice(r))}n.chaveVturb=l,n.marca=d,n.url=function(t,e){try{if(!t||"#"===String(t).charAt(0))return t;var n=new URL(String(t),location.href),r=n.searchParams,a=[];r.forEach((function(t,e){(i.test(e)||o.test(e)||!c.test(e)&&u(t,e))&&a.push(e)})),a.forEach((function(t){r.delete(t)}));var m=l(e),h=r.get("src");null!==h&&h!==m&&r.delete("src"),m&&!r.has("src")&&r.set("src",m);var _=s(r.get("utm_content")||"");return r.set("utm_content",_?_+"__"+d():d()),f(n)}catch(e){return t}};var m=/^(name|email|phone|fn|ln|em|ph|document|documento|doc|cpf|cnpj|e-mail|mail|nome|full_?name|first_?name|last_?name|phone_?number|user_?email|user_?name|telefone|cellphone|celular|mobile|whatsapp)$/i;n.interna=function(t){try{var e=new URL(String(t),location.href),n=e.searchParams,r=[];n.forEach((function(t,e){(/^(token|s_id|mcp_token)$/i.test(e)||m.test(e)||u(t,e))&&r.push(e)})),r.forEach((function(t){n.delete(t)}));var a=f(e),i=e.origin;return 0===a.indexOf(i)?a.slice(i.length):a}catch(e){return t}},n.externa=function(t){try{var e=new URL(String(t),location.href),n=e.searchParams;return["token","s_id","mcp_token"].forEach((function(t){n.delete(t)})),f(e)}catch(e){return t}};var h=["utm_source","utm_medium","utm_campaign","utm_term","utm_content","fbclid","gclid","wbraid","gbraid"];function _(t){try{var e=document.cookie.match(new RegExp("(?:^|; )"+t+"=([^;]*)"));if(!e)return null;try{return decodeURIComponent(e[1])}catch(t){return e[1]}}catch(t){return null}}function p(t){try{return crypto.subtle.digest("SHA-256",(new TextEncoder).encode(t)).then((function(t){return Array.prototype.map.call(new Uint8Array(t),(function(t){return("0"+t.toString(16)).slice(-2)})).join("")}))}catch(t){return Promise.resolve(null)}}n.origem=function(){var t={},e="nenhuma",n=null;try{n=new URLSearchParams(location.search)}catch(t){}h.forEach((function(r){var a=n?n.get(r):null;a&&(t[r]=a,e="url")}));for(var r=[window.__LCY_STASH,window.__LCY_STASH_JA],a=0;a<r.length;a++){var i=r[a];i&&h.forEach((function(n){!t[n]&&i[n]&&(t[n]=String(i[n]),"nenhuma"===e&&(e="guardado"))}))}return{d:t,fonte:e}},n.cookie=_,n.hashesPessoa=function(t,e,n){try{var r=String(t||"").toLowerCase().replace(/\s+/g," ").trim().split(" ").map((function(t){try{return t.replace(new RegExp("[^\\p{L}]","gu"),"")}catch(e){return t}})).filter(Boolean),a=String(n||"").replace(/\D/g,"");10!==a.length&&11!==a.length||(a="55"+a);var i=String(e||"").trim().toLowerCase(),o=r.length>1?r[r.length-1]:"",c=[i?p(i):null,a?p(a):null,r[0]?p(r[0]):null,o&&o!==r[0]?p(o):null];return Promise.all(c).then((function(t){return{em:t[0],ph:t[1],fn:t[2],ln:t[3]}}))}catch(t){return Promise.resolve({})}};var g=!1;function y(){if(e){try{var n=document.createElement("script");if(n.async=!0,n.src="https://www.googletagmanager.com/gtag/js?id=G-HKMPTX15RK",document.head.appendChild(n),window.dataLayer=window.dataLayer||[],window.gtag=function(){window.dataLayer.push(arguments)},window.gtag("js",new Date),window.gtag("config","AW-17669903431"),t.gads_compra){var r=!1;try{r="1"===sessionStorage.getItem("hx_gads_"+t.headline)}catch(t){}if(!r){try{sessionStorage.setItem("hx_gads_"+t.headline,"1")}catch(t){}window.gtag("event","conversion",{send_to:t.gads_compra})}}}catch(t){}try{a=window,i=document,c="script",a[o="clarity"]=a[o]||function(){(a[o].q=a[o].q||[]).push(arguments)},(u=i.createElement(c)).async=1,u.src="https://www.clarity.ms/tag/ox4mx9nv30",(l=i.getElementsByTagName(c)[0]).parentNode.insertBefore(u,l),t.clarity&&window.clarity("set","pagina",t.clarity)}catch(t){}var a,i,o,c,u,l}}n.ic=function(i,o){if(!g&&e){g=!0;var c=+(n.valor?n.valor():t.valor)||t.valor,u="ic_"+(window.HX_SID||"s")+"_"+Date.now().toString(36);try{"function"==typeof fbq&&fbq("track","InitiateCheckout",{value:c,currency:"BRL",content_name:t.produto},{eventID:u})}catch(f){}var f=Object.assign({valor:c,vsl_id:t.vsl_id,page_id:t.page_id,plataforma:"hubla"},i||{});if("function"==typeof window.hxTrack)try{var m={pixel:"1452797958735774",nome:"InitiateCheckout",id:u,dados:{value:c,currency:"BRL",content_name:t.produto,content_ids:t.content_ids||[],content_type:"product",content_category:"digital_product",num_items:1}};if(o){var h={};["em","ph","fn","ln"].forEach((function(t){var e=o[t];e&&(h[t]=e instanceof Array?e:[e])})),Object.keys(h).length&&(m.ud=h)}return void window.hxTrack("initiate_checkout",f,m)}catch(t){}try{var p=n.origem().d;fetch("https://n8n.hx-corp.com/webhook/JA-YT-CAPI-IC-DIRECT",{method:"POST",headers:{"Content-Type":"application/json"},keepalive:!0,body:JSON.stringify({event:"InitiateCheckout",funil:t.funil,headline:r(),valor:c,utm_source:p.utm_source||null,utm_medium:p.utm_medium||null,utm_campaign:p.utm_campaign||null,utm_term:p.utm_term||null,utm_content:(s(p.utm_content||"")?s(p.utm_content)+"__":"")+d(),fbclid:p.fbclid||null,fbp:_("_fbp"),fbc:_("_fbc"),event_id:u,sid:window.HX_SID||null,pid:window.HX_PID||null,external_id_hash:window.HX_SID_HASH||null,external_ids:[window.HX_PID_HASH,window.HX_PID_PIXEL_HASH,window.HX_SID_HASH].filter((function(t,e,n){return t&&n.indexOf(t)===e})),gclid:p.gclid||null,wbraid:p.wbraid||null,gbraid:p.gbraid||null,user_agent:navigator.userAgent||null,origem:a(location.href),pagina_origem:location.pathname,vsl_id:t.vsl_id,page_id:t.page_id,vsl_versao:null,plataforma:"hubla",vturb_key:l()||null,data:(new Date).toISOString()})}).catch((function(){}))}catch(t){}}},n.video=function(t){var e=null,n=!1,r=!1,a=!1,i=!1,o=null,c=!1,u=!1;function l(){try{var e=window.smartplayer&&window.smartplayer.instances;if(!e)return null;if(e[t.id])return e[t.id];for(var n=Object.keys(e),r=0;r<n.length;r++){var a=e[n[r]];if(a&&(a.instance&&a.instance.id===t.id||a.id===t.id||a.elementId===t.id))return a}if(1===n.length)return e[n[0]]}catch(t){}return null}function d(){var t,n=[],r=l();try{n.push(e&&+e.currentTime)}catch(t){}try{n.push(r&&r.video&&r.video.currentTime)}catch(t){}try{n.push(r&&r.currentTime)}catch(t){}try{n.push(r&&"function"==typeof r.getCurrentTime?r.getCurrentTime():null)}catch(t){}for(var a=0;a<n.length;a++){var i="number"==typeof(t=n[a])&&isFinite(t)&&t>=0?t:null;if(null!==i&&i>0)return i}return 0}function s(){try{if(e&&"boolean"==typeof e.inSmartAutoPlay)return e.inSmartAutoPlay}catch(t){}try{var t=l();if(t&&t.video&&"boolean"==typeof t.video.muted)return t.video.muted;if(t&&"boolean"==typeof t.smartAutoPlay)return t.smartAutoPlay&&!a}catch(t){}return!a}function f(){if(!n){n=!0,c=s();try{t.aoPlay&&t.aoPlay(c)}catch(t){}}}function m(){!function(){if(i)return!0;if(!(e=document.getElementById(t.id)))return!1;i=!0,["play","playing","player:play","smartplayer:play","video:play"].forEach((function(t){try{e.addEventListener(t,(function(){d()>1&&f()}))}catch(t){}}));try{e.addEventListener("timeupdate",(function(){d()>1&&f()}))}catch(t){}var n=e.parentNode||e;["pointerdown","touchstart","click","keydown"].forEach((function(t){try{n.addEventListener(t,(function(){a=!0}),!0)}catch(t){}}))}();var l=d();l>1&&f(),n&&c&&!u&&!s()&&function(){if(!u){u=!0;try{t.aoSom&&t.aoSom()}catch(t){}}}(),t.pitch&&l>=t.pitch&&!s()&&function(){if(!r){r=!0;try{t.aoPitch&&t.aoPitch()}catch(t){}}}(),!n||t.pitch&&!r||c&&!u||clearInterval(o)}return o=setInterval(m,1e3),m(),{tempo:d,tocou:function(){return a}}},"complete"===document.readyState?setTimeout(y,1500):window.addEventListener("load",(function(){setTimeout(y,1500)})),n.dl=function(e){try{(window.dataLayer=window.dataLayer||[]).push({event:"lcy_"+e,headline:r(),funil:t.funil||null})}catch(t){}}}();</script>
+<script>!function(){"use strict";var e=window.HXF;if(e){var t=e.cfg,o=e.ativo,n="upsell"===t.tipo;t.tipo,e.valor=function(){try{var e=document.querySelector("[data-up-cash],[data-dn-cash]"),o=e?parseFloat(e.textContent.replace(/[^\d,]/g,"").replace(",",".")):0;return isNaN(o)||!o?t.valor:o}catch(e){return t.valor}};var a=!1;if(function(){var n="hx_idt_"+t.headline,a=!1;try{a="1"===sessionStorage.getItem(n)}catch(e){}!a&&o&&window.LCY_UD&&"function"==typeof window.LCY_UD.then&&window.LCY_UD.then((function(o){if(o&&o.em){var a=e.evento("identify",{em_sha256:o.em[0],ph_sha256:o.ph&&o.ph[0]||null,fonte:"lcy_"+t.headline});try{sessionStorage.setItem(n,"1")}catch(e){}var i=setTimeout(l,2e3);a&&"function"==typeof a.then&&a.then((function(){clearTimeout(i),l()}),(function(){clearTimeout(i),l()}))}else l()}),(function(){l()}))}(),"complete"===document.readyState?setTimeout(l,6e3):window.addEventListener("load",(function(){setTimeout(l,6e3)})),t.player){var i=function(t){e.evento("video_play",{autoplay:!1,apos_autoplay_mudo:!!t},r("LCYUpsellPlay","play")),e.dl("video_play")};e.video({id:"vid-"+t.player,pitch:t.pitch,aoPlay:function(o){if(o)return e.evento("vsl_versao",{autoplay_mudo:!0,pitch_s:t.pitch||null}),void e.dl("video_autoplay");i(!1)},aoSom:function(){i(!0)},aoPitch:function(){e.evento("video_pitch",{origem:"vturb"},r("LCYUpsellPitch","pitch")),e.dl("video_pitch")}})}var c=!1;e.compra=function(t,o){var n=e.url(o,t),a=e.chaveVturb(t),i=null;if(!c){c=!0;try{i=r("LCYUpsellClique","clk")}catch(e){}}e.evento("checkout_click",{label:e.rotulo(t),href:e.redige(n),modo:"fast_checkout",vturb_key:a||null,plataforma:"hubla"},i);try{e.ic({origem_ic:"botao",modo:"fast_checkout",vturb_key:a||null},window.LCY_UD_VAL||null)}catch(e){}return e.dl("checkout"),n},e.recusa=function(t,o){var a=e.interna(o),i=0;try{for(var c=document.querySelectorAll("[data-up-no],[data-dn-no]"),r=0;r<c.length;r++)c[r]===t&&(i=r+1)}catch(e){}return e.evento("cta_click",{label:n?"recusou_genesis":"recusou_downsell",acao:n?"recusa_upsell":"recusa_downsell",posicao:i,href:a}),e.dl("recusa"),a},e.questionario=function(t,o){var n=e.externa(o);return e.evento("cta_click",{label:e.rotulo(t),acao:"questionario",href:e.redige(n)}),e.dl("questionario"),n}}function r(t,a){if(!n||!o)return null;var i="lcyup_"+a+"_"+(window.HX_SID||"s")+"_"+Date.now().toString(36),c={content_name:"VSL yTube G\xeanesis",content_category:"upsell",value:e.valor(),currency:"BRL"};try{"function"==typeof fbq&&fbq("trackCustom",t,c,{eventID:i})}catch(e){}var r={pixel:"1452797958735774",nome:t,id:i,dados:c};return window.LCY_UD_VAL&&(r.ud=window.LCY_UD_VAL),r}function l(){if(!a&&(a=!0,n)){var o="hx_vis_"+t.headline,i=!1;try{i="1"===sessionStorage.getItem(o)}catch(e){}if(!i){try{sessionStorage.setItem(o,"1")}catch(e){}var c=function(){try{e.evento("evento_meta",{nome:"LCYUpsellVisita"},r("LCYUpsellVisita","vis"))}catch(e){}};window.LCY_UD&&"function"==typeof window.LCY_UD.then?window.LCY_UD.then(c,c):c()}}}}();</script>
+<script>!function(){"use strict";var e=window.HXF;if(e){var t=e.cfg,a=e.ativo,i="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im50YXZldGptZm90bHdtY2d3c2p1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDQwNTAzNDksImV4cCI6MjA1OTYyNjM0OX0.jWCJr4qPHjiun2BCdx8U4Oi7cQ2gQmU-D0vrk10FGao",o="hx_qlcy_envio",n=null,r=0,c=!1,l="",s=0,u="";try{[].forEach.call(document.querySelectorAll("#f input[type=text],#f input[type=tel],#f input[type=email],#f textarea"),(function(e){e.setAttribute("data-clarity-mask","True")}))}catch(e){}e.qEtapa=function(t){e.evento("cta_click",{label:"etapa_"+(t+1),acao:"questionario_etapa",etapa:t+1,href:""}),e.dl("questionario_etapa")},e.qInvalido=function(t,a){if(!(++s>8)){var i=[];try{[].forEach.call(a.querySelectorAll(".field.bad"),(function(e){var t=e.querySelector("input,textarea");t&&t.name&&i.indexOf(t.name)<0&&i.push(t.name)}))}catch(e){}e.evento("cta_click",{label:"validacao_etapa_"+(t+1),acao:"questionario_invalido",etapa:t+1,campos:i.slice(0,12),href:""})}},e.qEnvio=function(t){r++,c=!1;try{n=JSON.parse(JSON.stringify(t))}catch(e){n=t}p("pendente"),e.evento("cta_click",{label:"enviar_respostas",acao:"questionario_envio",tentativa:r,href:""}),e.dl("questionario_envio");try{var a=String(t.email||"").trim().toLowerCase();a&&a!==l&&(l=a,e.hashesPessoa(t.nome,t.email,t.whatsapp_numeros||t.whatsapp).then((function(t){t&&t.em&&e.evento("identify",{em_sha256:t.em,ph_sha256:t.ph||null,fonte:"lcy_"+e.headline()+"_formulario"})}),(function(){})))}catch(e){}},e.qResultado=function(t,a){if(!c){var i=null,n=null;if(t)c=!0,i=+a||null;else{var l="";try{l=a&&"AbortError"===a.name?"tempo":String(a&&a.message||a||"")}catch(e){}l=l.slice(0,80),/^\d{3}$/.test(l)?i=+l:n=l||"rede"}if(p(t?"ok":"falhou",i,n),e.evento("cta_click",{label:t?"respostas_enviadas":"envio_falhou",acao:t?"questionario_enviado":"questionario_falhou",tentativa:r,http:i,erro:n,href:""}),e.dl(t?"questionario_enviado":"questionario_falhou"),t)try{localStorage.removeItem(o)}catch(e){}}}}function f(){if(u)return u;var e="";try{e=localStorage.getItem(o)||""}catch(e){}if(!/^[A-Za-z0-9_-]{8,64}$/.test(e)){e="q_"+Date.now().toString(36)+Math.random().toString(36).slice(2,10);try{localStorage.setItem(o,e)}catch(e){}}return u=e,e}function p(o,c,l){if(a&&n)try{var s=e.origem(),u={},p={};new URLSearchParams(location.search).forEach((function(e,t){/^(token|s_id|mcp_token)$/i.test(t)||(u[t]=e)})),Object.keys(n).forEach((function(e){p[e]=n[e]})),p.pagina=e.redige(p.pagina||"")||location.origin+location.pathname,fetch("https://ntavetjmfotlwmcgwsju.supabase.co/rest/v1/rpc/lp_questionario_lcy",{method:"POST",keepalive:!0,headers:{"Content-Type":"application/json",apikey:i,Authorization:"Bearer "+i},body:JSON.stringify({p:{envio_id:f(),tentativa:r,status:o,http:c||null,erro:l||null,respostas:p,urlParams:s.d,origem_utm:s.fonte,urlParamsDaVisita:u,timestamp:(new Date).toISOString(),userAgent:navigator.userAgent,referrer:e.redige(document.referrer||""),pageUrl:e.redige(location.href)||location.origin+location.pathname,hx_sid:window.HX_SID||null,pid:window.HX_PID||null,fbp:e.cookie("_fbp")||"",fbc:e.cookie("_fbc")||"",headline:e.headline(),funil:t.funil}})}).catch((function(){}))}catch(e){}}}();</script>
+</body>
+</html>
