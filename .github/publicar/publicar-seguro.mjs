@@ -12,6 +12,7 @@ import { createHash, randomUUID } from 'node:crypto'
 import { mkdtempSync, readdirSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, relative, sep } from 'node:path'
+import { aplicarEspelho } from './espelho-lucrando.mjs'
 
 const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null }
 const PROJETO = arg('--projeto')
@@ -52,6 +53,10 @@ const removerPermitido = /\[remover\]/i.test(mensagem)
 console.log(`1/5 Montando o pacote do commit ${gitCurto} (sem .github)`)
 const pkg = mkdtempSync(join(tmpdir(), `pages-${PROJETO}-`))
 sh(`git archive --format=tar HEAD -- . ":(exclude).github" | tar -x -C "${pkg.replace(/\\/g, '/')}"`, { shell: process.platform === 'win32' ? 'bash' : '/bin/sh' })
+// /lucrando/ é espelho gerado do novo LCY (espelho-lucrando.mjs): regera no pacote pra nunca publicar cópia velha
+const esp = aplicarEspelho(pkg)
+console.log(esp.mudou ? '   AVISO: lucrando/index.html commitado estava velho; publicando a cópia regerada do novo LCY (rode o espelho e commite)'
+  : '   lucrando/index.html confere com o novo LCY')
 const todos = listar(pkg)
 const prot = todos.filter(protegido).sort()
 if (!prot.length) throw new Error('Pacote vazio ou sem arquivo protegido')
